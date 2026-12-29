@@ -1,5 +1,5 @@
-# ramadhan-counter-cli
+# ramadhan-countdown-cli
 
 ```sh 
-cargo install --git https://github.com/luisadha/ramadhan-counter-cli
+cargo install --git https://github.com/luisadha/ramadhan-countdown-cli
 ```
